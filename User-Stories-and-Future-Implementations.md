@@ -1,5 +1,5 @@
 1. Users
-     * Sign  Up
+     *  Sign  Up
            * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign up form
                 * I should be able to enter my first and last name, email, username, password, city, and state on a sign up form
                 * The sign up form should display errors if validation requirements are not met
