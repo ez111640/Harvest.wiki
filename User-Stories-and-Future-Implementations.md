@@ -40,7 +40,7 @@
           * I should be able to delete the entire board with a button
           * The button should prompt for confirmation
                 * So that I don't delete a board my mistake
-3. Photos (Full crud)
+3. Pins (Full crud)
      * Create - As a registered and authenticated user:
           * I should be able to add a photo to a board
                 * The photo can be a link to another website or a static photo
@@ -74,7 +74,16 @@
           * I should be able to delete comments I left on a photo
                * I should be able to do so with a clearly labeled delete button below comments that I left
           * I should not be able to delete comments I didn't leave
-          
+5. Following
+     * Read - As a registered and authenticated user:
+          * I should be able to follow topics and see those topics listed on my profile page
+          * I should be given recommended pins based on the topics I follow
+          * I should be able to view boards based on the topics I follow
+     * Update - As a registered and authenticated user:
+          * I should be able to update my list of followed topics by adding topics
+     * Delete - As a registered and authenticated user: 
+          * I should be able to delete topics from my followed topics
+        
             
  
 
