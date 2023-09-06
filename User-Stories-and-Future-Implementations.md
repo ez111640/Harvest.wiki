@@ -76,7 +76,14 @@
           * I should not be able to delete comments I didn't leave
           
             
-       
+ 
+
+*******Future Implementations*********
+
+*Network/Chat with people nearby who have similar interests
+*Allow posting of products, events, and services
+*Set your boards to public or private, and view others' boards
+
     
 
           
